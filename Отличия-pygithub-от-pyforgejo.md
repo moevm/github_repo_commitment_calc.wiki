@@ -23,7 +23,8 @@ PyGithub:
 `Copy`
 `from github import Github`
 `g = Github(token="ваш_токен")  # или логин/пароль`
-	Методы:
+	
+Методы:
 *       get_user(): возвращает объект AuthenticatedUser (текущий пользователь).
 * 	get_repo("owner/repo"): возвращает объект Repository.
 * 	get_organization("org_name"): возвращает объект Organization.
