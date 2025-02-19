@@ -4,8 +4,8 @@ PyGithub:
 •	Использует токен доступа GitHub (Personal Access Token) или логин/пароль.
 
 Пример:
-from github import Github
-g = Github("ваш_токен")
+`from github import Github`
+`g = Github("ваш_токен")`
 
 PyForgejo:
 •	Использует токен доступа Forgejo/Gitea.
