@@ -201,4 +201,48 @@ PyForgejo:
 `for issue in issues:`
     `print(issue.title)`
 
+## Доступ к пользователям:
+PyGithub:
+* 	Использует метод get_user() для получения информации о пользователе.
+Пример:
+`user = g.get_user("username")`
+`print(user.name)`
+
+PyForgejo:
+* 	Использует аналогичный метод, но с учетом API Forgejo.
+Пример:
+`user = f.get_user("username")`
+`print(user.name)`
+
+## Доступ к репозиториям:
+PyGithub:
+* 	Использует метод get_repo() для получения репозитория.
+Пример:
+`repo = g.get_repo("username/repo")`
+`print(repo.name)`
+
+PyForgejo:
+* 	Использует аналогичный метод, но с учетом API Forgejo.
+Пример:
+`repo = f.get_repo("username/repo")`
+`print(repo.name)`
+
+## Обработка ошибок: 
+* 	PyGithub:
+* * 	Имеет встроенные механизмы обработки ошибок, такие как GithubException.
+* 	PyForgejo:
+* * 	Обработка ошибок зависит от реализации библиотеки и API Forgejo.
+
+## Дополнительные функции: 
+PyGithub:
+* 	Поддержка GraphQL API для сложных запросов.
+* 	Управление GitHub Pages.
+* 	Интеграция с GitHub Codespaces.
+* 	Управление GitHub Discussions.
+PyForgejo:
+* 	Отсутствие поддержки GraphQL API.
+* 	Нет аналогов GitHub Pages, Codespaces или Discussions.
+
+
+
 
