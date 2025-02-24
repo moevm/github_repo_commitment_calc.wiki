@@ -178,12 +178,11 @@ PyGithub:
     `print(commit.sha)`
 
 PyForgejo:
-	Использует аналогичный метод, но с учетом API Forgejo.
 Пример:
-`repo = f.get_repo("username/repo")`
-`commits = repo.get_commits()`
-`for commit in commits:`
-    `print(commit.sha)`
+`repo_get(owner, repo): Получает информацию о конкретном репозитории.`
+`list_commits(owner, repo): Возвращает список коммитов для указанного репозитория.`
+
+
 
 ## Доступ к Issues (проблемам): 
 
